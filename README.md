@@ -2,6 +2,10 @@
 
 YourTube Lab is a YouTube-style learning platform extended with the six assigned internship modules. The project keeps the training direction (Next.js/React frontend + Express backend + MongoDB/Mongoose) and adds a compact original visual layer rather than copying YouTube's branding.
 
+**Project type:** Full-stack project submission for the ElevanceSkills internship.  
+**Live app:** https://yourtube-g1so.onrender.com/  
+**Source code:** https://github.com/pm5120-alt/yourtube
+
 ## What is included
 
 1. **Advanced multilingual comments** — language selection, translation preview, replies, @mentions, likes/dislikes, sorting, moderation checks, CAPTCHA after repeated posting, predefined reports, moderation queue, soft deletion, edit/delete time window, comment history, duplicate-report protection and stale-edit detection.
